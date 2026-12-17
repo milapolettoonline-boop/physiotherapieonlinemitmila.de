@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Entdecke die KRIMOKU Rätselwelt von MILA Books. Spannende Sudoku-, Crime-Sudoku-, Cluedoku- und Logikrätsel für alle Rätselfans.">
+    <link rel="canonical" href="https://milaphysio.de/ebook/raetsel/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="KRIMOKU Rätselbücher – Sudoku, Crime Sudoku und Cluedoku">
+    <meta property="og:description" content="Entdecke die KRIMOKU Rätselwelt von MILA Books. Spannende Sudoku-, Crime-Sudoku-, Cluedoku- und Logikrätsel für alle Rätselfans.">
+    <meta property="og:url" content="https://milaphysio.de/ebook/raetsel/">
+    <meta property="og:image" content="https://milaphysio.de/ebook/images/kl%C3%A4rschlamm%20krimi%20sudoku%20.webp">
+    <title>KRIMOKU Rätselbücher – Sudoku, Crime Sudoku und Cluedoku</title>
+    <style>
+        :root {
+            --ink: #263238;
+            --muted: #647174;
+            --teal: #155d60;
+            --teal-dark: #10494b;
+            --gold: #c89435;
+            --cream: #f7f3ec;
+            --white: #fff;
+            --line: #e8e2d8;
+            --serif: Georgia, "Times New Roman", serif;
+            --sans: Arial, Helvetica, sans-serif;
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin: 0; color: var(--ink); background: var(--cream); font: 16px/1.65 var(--sans); }
+        img { display: block; max-width: 100%; }
+        .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+        .site-header { padding: 18px 0; background: var(--white); border-bottom: 1px solid var(--line); }
+        .brand { display: flex; justify-content: center; }
+        .brand img { width: min(220px, 56vw); height: 150px; object-fit: contain; }
+        .hero { padding: clamp(36px, 6vw, 64px) 0 34px; text-align: center; }
+        .eyebrow { margin: 0 0 12px; color: var(--gold); font-size: .76rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+        h1, h2 { font-family: var(--serif); line-height: 1.2; }
+        h1 { margin: 0; color: var(--teal-dark); font-size: clamp(2.4rem, 6vw, 4.1rem); font-weight: 500; }
+        h1 span { display: block; margin-top: 8px; color: var(--gold); font-family: var(--sans); font-size: clamp(1.05rem, 2.4vw, 1.4rem); font-weight: 700; letter-spacing: .19em; }
+        .tagline { margin: 20px 0 8px; color: var(--teal); font-family: var(--serif); font-size: clamp(1.1rem, 2.5vw, 1.35rem); }
+        .intro { max-width: 700px; margin: 0 auto; color: var(--muted); }
+        .books { padding: 18px 0 54px; }
+        .book-card { display: grid; grid-template-columns: minmax(240px, .8fr) 1.2fr; align-items: center; gap: clamp(28px, 6vw, 68px); max-width: 900px; margin: 0 auto; padding: clamp(22px, 5vw, 44px); background: var(--white); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 10px 28px rgba(24, 57, 58, .08); }
+        .cover { display: flex; justify-content: center; }
+        .cover img { width: 100%; max-height: 510px; object-fit: contain; border-radius: 6px; }
+        .book-copy .eyebrow { margin-bottom: 10px; }
+        h2 { margin: 0 0 16px; color: var(--teal-dark); font-size: clamp(1.65rem, 3.4vw, 2.35rem); font-weight: 500; }
+        .book-copy p:last-child { margin-bottom: 0; color: var(--muted); }
+        .back { padding: 0 0 56px; text-align: center; }
+        .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 12px 24px; border: 1px solid var(--teal); border-radius: 999px; color: var(--white); background: var(--teal); font: 700 .92rem/1.4 var(--sans); text-align: center; text-decoration: none; transition: background-color .18s ease, border-color .18s ease; }
+        .button:hover, .button:focus-visible { background: var(--teal-dark); border-color: var(--teal-dark); }
+        .button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+        .site-footer { padding: 20px 0; color: var(--muted); background: var(--white); border-top: 1px solid var(--line); text-align: center; font-size: .86rem; }
+        .site-footer p { margin: 0; }
+        @media (max-width: 680px) {
+            .wrap { width: calc(100% - 32px); }
+            .brand img { height: 126px; }
+            .book-card { grid-template-columns: 1fr; gap: 24px; }
+            .cover img { width: min(100%, 350px); max-height: 460px; }
+            .book-copy { text-align: center; }
+        }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+    </style>
+    <link rel="stylesheet" href="/consent/vendor/klaro.min.css">
+    <link rel="stylesheet" href="/consent/consent.css">
+    <script defer src="/consent/klaro-config.js"></script>
+    <script defer data-config="klaroConfig" src="/consent/vendor/klaro.js"></script>
+    <script defer src="/consent/consent-ui.js"></script>
+    <script defer src="/consent/tracking-events.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap brand">
+            <img src="../images/Krimoku logo.webp" alt="KRIMOKU Rätselwelt – MILA Books" width="220" height="150" fetchpriority="high">
+        </div>
+    </header>
+    <main>
+        <section class="hero" aria-labelledby="page-title">
+            <div class="wrap">
+                <p class="eyebrow">MILA Books präsentiert</p>
+                <h1 id="page-title">KRIMOKU<span>RÄTSELWELT</span></h1>
+                <p class="tagline">Denksport, Spannung und Rätselspaß für jedes Köpfchen.</p>
+                <p class="intro">Entdecke unsere Welt der Rätselbücher! Von klassischen Sudoku-Rätseln über spannende Kriminalfälle bis hin zu kniffligen Logikaufgaben – hier findest du die passende Herausforderung.</p>
+            </div>
+        </section>
+        <section class="books" aria-label="Rätselbücher">
+            <div class="wrap">
+                <article class="book-card">
+                    <div class="cover">
+                        <img src="../images/klärschlamm krimi sudoku .webp" alt="Buchcover: Klärschlamm Anti-Stress-Center – Das große Anti-Stress-Krimi-Rätselbuch für Frauen, mit klassischem Sudoku, Krimi-Sudoku, Cluedoku, Mordrätsel und Logikrätseln" width="1024" height="1792" fetchpriority="high">
+                    </div>
+                    <div class="book-copy">
+                        <p class="eyebrow">Das erste Rätselbuch</p>
+                        <h2>Das große Anti-Stress-Krimi-Rätselbuch für Frauen</h2>
+                        <p>Ein Rätselmix mit klassischem Sudoku, Krimi-Sudoku, Cluedoku, Mordrätseln und Logikrätseln.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <nav class="back" aria-label="Zurück zur Buchauswahl">
+            <a class="button" href="/ebook/">Zurück zu Bücher und E-Books</a>
+        </nav>
+    </main>
+    <footer class="site-footer"><div class="wrap"><p>MILA Books · KRIMOKU Rätselwelt</p></div></footer>
+</body>
+</html>
