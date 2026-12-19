@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Entdecke KRIMOKU – das Krimi-Rätselbuch mit 90 spannenden Rätselfällen, Cluedoku, Tatort-Logik, Forensik und weiteren kniffligen Herausforderungen.">
+    <link rel="canonical" href="https://milaphysio.de/ebook/raetsel/krimoku/">
+    <meta property="og:type" content="product">
+    <meta property="og:title" content="KRIMOKU – Krimi Sudoku | 90 spannende Rätselfälle">
+    <meta property="og:description" content="90 Rätselfälle. Eine Mission: Löse den Fall! Entdecke KRIMOKU, das Krimi-Rätselbuch für alle Logik- und Krimifans.">
+    <meta property="og:url" content="https://milaphysio.de/ebook/raetsel/krimoku/">
+    <meta property="og:image" content="https://milaphysio.de/ebook/raetsel/Imagens/Krimoku%20webp.webp">
+    <title>KRIMOKU – Krimi Sudoku | 90 spannende Rätselfälle</title>
+    <style>
+        :root { --ink:#263238; --muted:#647174; --teal:#155d60; --teal-dark:#10494b; --gold:#c89435; --cream:#f7f3ec; --white:#fff; --line:#e8e2d8; --serif:Georgia,"Times New Roman",serif; --sans:Arial,Helvetica,sans-serif; }
+        *,*::before,*::after { box-sizing:border-box; }
+        html { scroll-behavior:smooth; }
+        body { margin:0; color:var(--ink); background:var(--cream); font:16px/1.65 var(--sans); }
+        img { display:block; max-width:100%; }
+        .wrap { width:min(1080px,calc(100% - 40px)); margin-inline:auto; }
+        .site-header { padding:18px 0; background:var(--white); border-bottom:1px solid var(--line); }
+        .brand { display:flex; justify-content:center; }
+        .brand img { width:min(220px,56vw); height:150px; object-fit:contain; }
+        .hero { padding:clamp(38px,7vw,80px) 0; }
+        .hero-grid { display:grid; grid-template-columns:minmax(240px,.8fr) 1.2fr; align-items:center; gap:clamp(32px,7vw,76px); }
+        .cover { width:min(100%,390px); max-height:610px; margin:auto; object-fit:contain; border-radius:8px; box-shadow:0 18px 40px rgba(24,57,58,.17); }
+        .eyebrow { margin:0 0 12px; color:var(--gold); font-size:.76rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+        h1,h2,h3 { font-family:var(--serif); line-height:1.2; }
+        h1 { margin:0; color:var(--teal-dark); font-size:clamp(2.2rem,5vw,3.8rem); font-weight:500; }
+        h2 { margin:0 0 24px; color:var(--teal-dark); font-size:clamp(1.8rem,4vw,2.7rem); font-weight:500; text-align:center; }
+        h3 { margin:0 0 10px; color:var(--teal-dark); font-size:1.3rem; }
+        .subtitle { margin:14px 0 18px; color:var(--teal); font:clamp(1.15rem,2.5vw,1.45rem)/1.4 var(--serif); }
+        .lead { color:var(--muted); font-size:1.05rem; }
+        .button { display:inline-flex; min-height:48px; align-items:center; justify-content:center; padding:12px 24px; border:1px solid var(--teal); border-radius:999px; color:var(--white); background:var(--teal); font:700 .95rem/1.4 var(--sans); text-align:center; text-decoration:none; transition:background-color .18s ease,border-color .18s ease; }
+        .button:hover,.button:focus-visible { background:var(--teal-dark); border-color:var(--teal-dark); }
+        .button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+        .section { padding:clamp(48px,7vw,76px) 0; }
+        .section-white { background:var(--white); }
+        .section-intro { max-width:690px; margin:-8px auto 32px; color:var(--muted); text-align:center; }
+        .feature-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+        .feature { padding:24px; background:var(--white); border:1px solid var(--line); border-radius:14px; }
+        .section-white .feature { background:var(--cream); }
+        .feature p { margin:0; color:var(--muted); }
+        .gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:22px; }
+        .gallery figure { width:100%; margin:0; padding:14px; background:var(--white); border:1px solid var(--line); border-radius:16px; box-shadow:0 10px 28px rgba(24,57,58,.08); }
+        .gallery figure:first-child { grid-column:1 / -1; width:min(100%,430px); justify-self:center; }
+        .gallery img { width:100%; height:auto; max-height:620px; object-fit:contain; }
+        figcaption { padding:10px 4px 2px; color:var(--muted); text-align:center; font-size:.9rem; }
+        .buy { padding:clamp(44px,7vw,72px) 24px; background:var(--teal-dark); color:var(--white); text-align:center; }
+        .buy h2 { margin-bottom:12px; color:var(--white); }
+        .buy p { margin:0 auto 24px; max-width:640px; color:rgba(255,255,255,.86); }
+        .buy .button { color:var(--teal-dark); background:var(--white); border-color:var(--white); }
+        .buy .button:hover,.buy .button:focus-visible { background:var(--cream); border-color:var(--cream); }
+        .back { padding:28px 0; text-align:center; }
+        .site-footer { padding:20px 0; color:var(--muted); background:var(--white); border-top:1px solid var(--line); text-align:center; font-size:.86rem; }
+        .site-footer p { margin:0; }
+        @media(max-width:700px) { .wrap { width:calc(100% - 32px); } .brand img { height:126px; } .hero-grid { grid-template-columns:1fr; gap:30px; text-align:center; } .cover { width:min(78%,330px); max-height:480px; } .feature-grid,.gallery { grid-template-columns:1fr; } .gallery figure:first-child { grid-column:auto; } }
+        @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; } }
+    </style>
+    <link rel="stylesheet" href="/consent/vendor/klaro.min.css">
+    <link rel="stylesheet" href="/consent/consent.css">
+    <script defer src="/consent/klaro-config.js"></script>
+    <script defer data-config="klaroConfig" src="/consent/vendor/klaro.js"></script>
+    <script defer src="/consent/consent-ui.js"></script>
+    <script defer src="/consent/tracking-events.js"></script>
+</head>
+<body>
+    <header class="site-header"><div class="wrap brand"><a href="/ebook/raetsel/" aria-label="Zur KRIMOKU Rätselwelt"><img src="../../images/Krimoku%20logo.webp" alt="KRIMOKU Rätselwelt – MILA Books" width="220" height="150" fetchpriority="high"></a></div></header>
+    <main>
+        <section class="hero" aria-labelledby="page-title"><div class="wrap hero-grid">
+            <img class="cover" src="../Imagens/Krimoku%20webp.webp" alt="Buchcover KRIMOKU – KRIMI SUDOKU" fetchpriority="high">
+            <div><p class="eyebrow">Das Krimi-Rätselbuch</p><h1 id="page-title">KRIMOKU – KRIMI SUDOKU</h1><p class="subtitle">90 Rätselfälle. Eine Mission: Löse den Fall!</p>
+                <p class="lead">Bist du bereit, deine detektivischen Fähigkeiten unter Beweis zu stellen? In KRIMOKU erwarten dich spannende Kriminalfälle, knifflige Logikaufgaben und abwechslungsreiche Rätsel. Untersuche Hinweise, kombiniere Informationen und finde heraus, wer der Täter ist.</p>
+                <a class="button" href="https://www.amazon.de/krimi-sudoku/s?k=krimi+sudoku&amp;rh=p_78%3AB0HWQQYV96" target="_blank" rel="noopener noreferrer">KRIMOKU auf Amazon entdecken</a>
+            </div>
+        </div></section>
+        <section class="section section-white" aria-labelledby="erwartet-dich"><div class="wrap">
+            <p class="eyebrow" style="text-align:center">Spannung auf jeder Seite</p><h2 id="erwartet-dich">Das erwartet dich im Buch</h2>
+            <div class="feature-grid">
+                <article class="feature"><h3>CLUEDOKU – Mörderische Logik</h3><p>Untersuche Tatorte, kombiniere Hinweise und finde heraus, welche Personen, Räume und Gegenstände zusammengehören.</p></article>
+                <article class="feature"><h3>TATORT-LOGIKRÄTSEL</h3><p>Analysiere Hinweise und rekonstruiere den Tatort.</p></article>
+                <article class="feature"><h3>MURDATE – Finde das Morddatum</h3><p>Kombiniere Informationen und entschlüssele das gesuchte Datum.</p></article>
+                <article class="feature"><h3>MURDSEARCH – Die mörderische Wortsuche</h3><p>Entdecke versteckte Begriffe rund um Kriminalfälle.</p></article>
+                <article class="feature"><h3>ALIBI BREAKER – Die Zeitleiste</h3><p>Untersuche Zeitangaben und überprüfe die Alibis der Verdächtigen.</p></article>
+                <article class="feature"><h3>MEDIZINISCHE BEFUNDE – Forensik</h3><p>Analysiere forensische Hinweise und medizinische Befunde.</p></article>
+                <article class="feature"><h3>KRIMI-LOGIKRÄTSEL – Murder Grid</h3><p>Löse komplexe Logikgitter und kombiniere die Informationen richtig.</p></article>
+            </div>
+        </div></section>
+        <section class="section" aria-labelledby="galerie"><div class="wrap"><h2 id="galerie">Ein Blick auf KRIMOKU</h2><p class="section-intro">Entdecke das Buchcover und originale Einblicke in die Innenseiten von KRIMOKU – KRIMI SUDOKU.</p>
+            <div class="gallery">
+                <figure><img src="../Imagens/Krimoku%20webp.webp" alt="KRIMOKU – KRIMI SUDOKU, das Krimi-Rätselbuch" loading="lazy"><figcaption>KRIMOKU – KRIMI SUDOKU</figcaption></figure>
+                <figure><img src="../Imagens/Krimoku%20innenbuch%2001.webp" alt="Originale Innenseite aus KRIMOKU mit Logikrätseln und Hinweisen" loading="lazy"><figcaption>Ein kleiner Einblick in die Innenseiten</figcaption></figure>
+                <figure><img src="../Imagens/Krimoku%20innenbuch%2002.webp" alt="Originale Rätselseite aus KRIMOKU – KRIMI SUDOKU" loading="lazy"><figcaption>Ein kleiner Einblick in die Innenseiten</figcaption></figure>
+            </div>
+        </div></section>
+        <section class="buy" id="kaufen" aria-labelledby="buy-title"><div class="wrap"><h2 id="buy-title">Bereit, deinen ersten Fall zu lösen?</h2><p>Entdecke KRIMOKU und stelle deine detektivischen Fähigkeiten auf die Probe.</p><a class="button" href="https://www.amazon.de/krimi-sudoku/s?k=krimi+sudoku&amp;rh=p_78%3AB0HWQQYV96" target="_blank" rel="noopener noreferrer">Jetzt auf Amazon entdecken</a></div></section>
+        <nav class="back" aria-label="Zurück zur Rätselbuchauswahl"><a class="button" href="/ebook/raetsel/">Zurück zur KRIMOKU Rätselwelt</a></nav>
+    </main>
+    <footer class="site-footer"><div class="wrap"><p>MILA Books · KRIMOKU Rätselwelt</p></div></footer>
+</body>
+</html>
